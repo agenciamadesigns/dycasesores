@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Contacto | D&C Asesores Financieros</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="icon" href="assets/img/icon.png" />
+  </head>
+  <body data-page="contacto">
+    <div id="site-header"></div>
+    <main id="main">
+      <section class="pagehero">
+        <div class="container">
+          <div class="crumbs"><a href="index.html">Inicio</a> / Contacto</div>
+          <h1>Contacto</h1>
+          <p>Cuéntanos qué financiamiento necesitas y analizaremos tu caso.</p>
+        </div>
+      </section>
+      <section class="section">
+        <div class="container contact">
+          <form id="form">
+            <div class="row">
+              <label
+                >Nombre completo<input
+                  name="nombre"
+                  required
+                  autocomplete="name" /></label
+              ><label
+                >Empresa<input name="empresa" autocomplete="organization"
+              /></label>
+            </div>
+            <div class="row">
+              <label
+                >Correo electrónico<input
+                  name="correo"
+                  type="email"
+                  required
+                  autocomplete="email" /></label
+              ><label
+                >Teléfono<input name="tel" type="tel" autocomplete="tel"
+              /></label>
+            </div>
+            <label
+              >Tipo de crédito<select name="tipo">
+                <option>Empresarial</option>
+                <option>PyME</option>
+                <option>Hipotecario</option>
+                <option>Arrendamiento / flotillas</option>
+                <option>Otro o no estoy seguro</option>
+              </select></label
+            >
+            <label
+              >Mensaje<textarea
+                name="mensaje"
+                rows="6"
+                placeholder="Describe brevemente tu necesidad de financiamiento"
+              ></textarea>
+            </label>
+            <button class="btn btn-navy" type="submit">Enviar solicitud</button>
+            <p id="msg" role="status"></p>
+            <p class="note">
+              Tus datos se usarán únicamente para atender tu solicitud.
+            </p>
+          </form>
+          <aside class="info">
+            <div><b>Correo</b><span data-cfg="email"></span></div>
+            <div><b>Teléfono</b><span data-cfg="telefono"></span></div>
+            <div><b>Ubicación</b><span data-cfg="ubicacion"></span></div>
+            <div><b>Horario</b><span data-cfg="horario"></span></div>
+          </aside>
+        </div>
+      </section>
+    </main>
+    <div id="site-footer"></div>
+    <script src="js/main.js"></script>
+  </body>
+</html>
