@@ -12,6 +12,10 @@
     />
     <link rel="stylesheet" href="css/styles.css" />
     <link rel="icon" href="assets/img/icon.png" />
+    <link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+/>
   </head>
   <body data-page="contacto">
     <div id="site-header"></div>
@@ -23,60 +27,36 @@
           <p>Cuéntanos qué financiamiento necesitas y analizaremos tu caso.</p>
         </div>
       </section>
-      <section class="section">
-        <div class="container contact">
-          <form id="form">
-            <div class="row">
-              <label
-                >Nombre completo<input
-                  name="nombre"
-                  required
-                  autocomplete="name" /></label
-              ><label
-                >Empresa<input name="empresa" autocomplete="organization"
-              /></label>
-            </div>
-            <div class="row">
-              <label
-                >Correo electrónico<input
-                  name="correo"
-                  type="email"
-                  required
-                  autocomplete="email" /></label
-              ><label
-                >Teléfono<input name="tel" type="tel" autocomplete="tel"
-              /></label>
-            </div>
-            <label
-              >Tipo de crédito<select name="tipo">
-                <option>Empresarial</option>
-                <option>PyME</option>
-                <option>Hipotecario</option>
-                <option>Arrendamiento / flotillas</option>
-                <option>Otro o no estoy seguro</option>
-              </select></label
-            >
-            <label
-              >Mensaje<textarea
-                name="mensaje"
-                rows="6"
-                placeholder="Describe brevemente tu necesidad de financiamiento"
-              ></textarea>
-            </label>
-            <button class="btn btn-navy" type="submit">Enviar solicitud</button>
-            <p id="msg" role="status"></p>
-            <p class="note">
-              Tus datos se usarán únicamente para atender tu solicitud.
-            </p>
-          </form>
-          <aside class="info">
-            <div><b>Correo</b><span data-cfg="email"></span></div>
-            <div><b>Teléfono</b><span data-cfg="telefono"></span></div>
-            <div><b>Ubicación</b><span data-cfg="ubicacion"></span></div>
-            <div><b>Horario</b><span data-cfg="horario"></span></div>
-          </aside>
-        </div>
-      </section>
+<section class="section alt">
+  <div class="container">
+    <!-- WhatsApp destacado -->
+    <div class="wa-card">
+      <div class="wa-ico"><i class="fa-brands fa-whatsapp"></i></div>
+      <div class="wa-txt">
+        <h2>Contáctanos por WhatsApp</h2>
+        <p>
+          Escríbenos directamente, cuéntanos qué financiamiento necesitas y
+          analizaremos tu caso.
+        </p>
+      </div>
+      <a class="btn-wa" data-wa href="#" target="_blank" rel="noopener">
+        <i class="fa-brands fa-whatsapp"></i> Escribir por WhatsApp
+      </a>
+    </div>
+
+    <div class="contact2">
+      <!-- Datos de contacto -->
+      <div class="info2">
+        <h3>Datos de contacto</h3>
+        <div><b>Correo</b><span data-cfg="email"></span></div>
+        <div><b>Teléfono</b><span data-cfg="telefono"></span></div>
+        <div><b>Ubicación</b><span data-cfg="ubicacion"></span></div>
+        <div><b>Horario</b><span data-cfg="horario"></span></div>
+      </div>
+
+    </div>
+  </div>
+</section>
     </main>
     <div id="site-footer"></div>
     <script src="js/main.js"></script>

@@ -1,5 +1,6 @@
 /* D&C Asesores Financieros - scripts */
 /* Edita aquí los datos de contacto reales */
+
 const CONFIG = {
   empresa: "D&C Asesores Financieros",
   email: "contacto@dcasesores.mx",
@@ -7,6 +8,11 @@ const CONFIG = {
   whatsapp: "5255000000000",
   ubicacion: "Ciudad de México",
   horario: "Lunes a viernes, 9:00 a 18:00",
+  redes: {
+    facebook: "https://www.facebook.com/TU-PAGINA",
+    instagram: "https://www.instagram.com/TU-USUARIO",
+    linkedin: "https://www.linkedin.com/company/TU-EMPRESA",
+  },
 };
 
 const page = document.body.dataset.page;
@@ -42,6 +48,16 @@ document.getElementById("site-footer").innerHTML = `
 </div></footer>`;
 
 /* Datos de contacto en la página de contacto */
+/* Enlaces de WhatsApp y redes sociales */
+document.querySelectorAll("[data-wa]").forEach((a) => {
+  const txt = encodeURIComponent(
+    "Hola, me gustaría recibir asesoría sobre un financiamiento.",
+  );
+  a.href = `https://wa.me/${CONFIG.whatsapp}?text=${txt}`;
+});
+document.querySelectorAll("[data-social]").forEach((a) => {
+  a.href = CONFIG.redes[a.dataset.social] || "#";
+});
 document
   .querySelectorAll("[data-cfg]")
   .forEach((el) => (el.textContent = CONFIG[el.dataset.cfg]));
