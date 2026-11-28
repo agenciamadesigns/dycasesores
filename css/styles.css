@@ -959,7 +959,7 @@ textarea:focus {
   background-image: url("../assets/img/empresarial.jpg"), var(--ph);
 }
 .pimg.pyme {
-  background-image: url("../assets/img/pyme.jpg"), var(--ph);
+  background-image: url("../assets/img/pyme.png"), var(--ph);
 }
 .pimg.hip {
   background-image: url("../assets/img/hipotecario.jpg"), var(--ph);
@@ -1550,4 +1550,20 @@ body[data-page="contacto"] .pagehero {
   .contact2 {
     grid-template-columns: 1fr;
   }
+}
+
+/* ---------- Dato en cabecera (discreto) ---------- */
+.pagehero .hero-note {
+  margin: 22px 0 0;
+  padding-top: 18px;
+  max-width: 56ch;
+  border-top: 1px solid rgba(255, 255, 255, 0.18);
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #b9c6d6;
+}
+.pagehero .hero-note strong {
+  color: #e3cfa3;
+  font-weight: 600;
+  white-space: nowrap;
 }
