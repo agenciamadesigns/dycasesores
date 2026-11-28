@@ -1627,4 +1627,18 @@ body[data-page="contacto"] .pagehero {
   margin-left: auto;
   padding-left: 12px;
   color: var(--gold-d);
-  font-size:
+  font-size: 1.25rem;
+  transition: transform 0.25s;
+}
+.wa-btns .btn-wa:hover::after {
+  transform: translateX(5px);
+}
+
+@media (max-width: 900px) {
+  .wa-btns {
+    width: 100%;
+  }
+  .wa-btns .btn-wa {
+    min-width: 0;
+  }
+}
