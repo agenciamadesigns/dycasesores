@@ -6,7 +6,10 @@ const CONFIG = {
   email: "contacto@dcasesores.mx",
   telefono: "+52 55 0000 0000",
   whatsapp: "5255000000000",
-  ubicacion: "Ciudad de México",
+  whatsappTxt: "+52 55 0000 0000",
+  whatsapp2: "5255111111111",
+  whatsapp2Txt: "+52 55 1111 1111",
+  ubicacion: "Hermosillo, Sonora, México",
   horario: "Lunes a viernes, 9:00 a 18:00",
   redes: {
     facebook: "https://www.facebook.com/TU-PAGINA",
@@ -48,12 +51,12 @@ document.getElementById("site-footer").innerHTML = `
 </div></footer>`;
 
 /* Datos de contacto en la página de contacto */
-/* Enlaces de WhatsApp y redes sociales */
+/* Enlaces de WhatsApp (dos números) */
 document.querySelectorAll("[data-wa]").forEach((a) => {
   const txt = encodeURIComponent(
     "Hola, me gustaría recibir asesoría sobre un financiamiento.",
   );
-  a.href = `https://wa.me/${CONFIG.whatsapp}?text=${txt}`;
+  a.href = `https://wa.me/${CONFIG[a.dataset.wa]}?text=${txt}`;
 });
 document.querySelectorAll("[data-social]").forEach((a) => {
   a.href = CONFIG.redes[a.dataset.social] || "#";
